@@ -1,2 +1,2 @@
 Welcome to wiki
-Click to see how to add runs
+Click to see how to add runs: https://github.com/chaoling/ironpegasusfll_bioglow/wiki/main
