@@ -1,1 +1,1 @@
-Go back: **https://github.com/chaoling/ironpegasusfll_bioglow/wiki**
+Go to main wiki page: **https://github.com/chaoling/ironpegasusfll_bioglow/wiki**
